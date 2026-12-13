@@ -1,0 +1,7 @@
+langchain
+wikipedia
+langchain-community
+langchain-ChatGoogleGenerativeAI
+python-dotenv
+pydantic
+duckduckgo-search
